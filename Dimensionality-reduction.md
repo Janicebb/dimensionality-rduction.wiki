@@ -1,1 +1,1 @@
-The code and data for dimensionality reduction。
+The code and data for dimensionality reduction.
